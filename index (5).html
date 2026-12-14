@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oath of Office</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 30px 16px;
+      background: #f2f2f2;
+      color: #111;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .paper {
+      width: 100%;
+      max-width: 620px;
+      min-height: 850px;
+      margin: 0 auto;
+      padding: 48px 58px 42px;
+      background: #fff;
+      box-shadow: 0 2px 12px rgba(0,0,0,.12);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+    .form-number { font-size: 10px; line-height: 1.1; font-weight: bold; }
+    .revised { font-size: 9px; font-style: italic; font-weight: normal; }
+    .heading { text-align: center; margin-top: 22px; line-height: 1.35; font-weight: bold; }
+    .heading .republic { font-size: 15px; }
+    .heading .department, .heading .division { font-size: 14px; text-decoration: underline; }
+    h1 { text-align: center; font-size: 17px; margin: 30px 0 22px; }
+    .fill-line {
+      display: inline-block;
+      border-bottom: 1px solid #111;
+      height: 17px;
+      vertical-align: bottom;
+    }
+    .name-line { width: 72%; }
+    .address-line { width: 100%; }
+    .position-line { width: 61%; }
+    .field-label { display: block; text-align: center; font-size: 10px; margin-top: -2px; }
+    .opening { margin: 0 0 4px; }
+    .address-block { margin: 12px 0 8px; }
+    .body-copy { text-align: justify; line-height: 1.85; margin-top: 10px; }
+    .body-copy p { margin: 0 0 10px; }
+    .help { margin: 14px 0 0 28px; }
+    .signature { width: 48%; margin: 48px 0 25px auto; text-align: center; font-size: 11px; line-height: 1.2; }
+    .signature .line { border-top: 1px solid #111; margin-bottom: 4px; }
+    .id-details { font-size: 10px; line-height: 1.4; }
+    .id-details span { display: inline-block; width: 110px; border-bottom: 1px solid #111; height: 12px; }
+    hr { border: 0; border-top: 2px solid #777; margin: 18px 0 25px; }
+    .sworn { text-align: center; line-height: 1.6; }
+    .sworn .date-line { display: inline-block; width: 88px; border-bottom: 1px solid #111; }
+    .superintendent { text-align: right; margin-top: 18px; font-size: 12px; }
+    .superintendent strong { display: block; }
+    .page-mark { text-align: center; margin-top: 12px; font-weight: bold; }
+    @media (max-width: 520px) {
+      body { padding: 0; background: #fff; }
+      .paper { padding: 28px 24px; box-shadow: none; min-height: 100vh; }
+      .body-copy { line-height: 1.7; }
+      .name-line { width: 67%; }
+    }
+    @media print {
+      body { padding: 0; background: #fff; }
+      .paper { max-width: none; min-height: 0; box-shadow: none; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="paper">
+    <div class="form-number">CS Form No. 32<br><span class="revised">Revised 2018</span></div>
+
+    <header class="heading">
+      <div class="republic">REPUBLIC OF THE PHILIPPINES</div>
+      <div class="department">Department of Education</div>
+      <div class="division">Schools Division of Calbayog City</div>
+    </header>
+
+    <h1>OATH OF OFFICE</h1>
+
+    <p class="opening">I, <span class="fill-line name-line"></span> of</p>
+    <span class="field-label">(Name of the Appointee)</span>
+
+    <div class="address-block">
+      <span class="fill-line address-line"></span>
+      <span class="field-label">(Address of the Appointee)</span>
+    </div>
+
+    <p class="opening">having been appointed to the position of <span class="fill-line position-line"></span> hereby</p>
+    <span class="field-label">(Position Title)</span>
+
+    <div class="body-copy">
+      <p>solemnly swear, that I will faithfully discharge to the best of my ability, the duties of my present position and of all others that I may hereafter hold under the Republic of the Philippines; that I will bear true faith and allegiance to the same; that I will obey the laws, legal orders, and decrees promulgated by the duly constituted authorities of the Republic of the Philippines; and that I impose this obligation upon myself voluntarily, without mental reservation or purpose of evasion.</p>
+    </div>
+
+    <p class="help">SO HELP ME GOD.</p>
+
+    <div class="signature">
+      <div class="line"></div>
+      (Signature over Printed Name<br>of the Appointee)
+    </div>
+
+    <div class="id-details">
+      Government ID: <span></span><br>
+      ID Number: <span></span><br>
+      Date Issued: <span></span>
+    </div>
+
+    <hr>
+
+    <div class="sworn">
+      Subscribed and sworn to before me this <span class="date-line"></span> day of<br>
+      <span class="date-line" style="width:110px"></span>, 20<span class="date-line" style="width:25px"></span> in Calbayog City, Philippines.
+    </div>
+
+    <div class="superintendent">
+      <strong>THELMA CABADSAN-QUITALIG PhD, CESO V</strong>
+      School Division Superintendent
+    </div>
+    <div class="page-mark">V</div>
+  </main>
+</body>
+</html>
